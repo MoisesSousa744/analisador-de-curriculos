@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisador de Currículos com IA</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+        label { font-weight: bold; display: block; margin-top: 15px; }
+        textarea { width: 100%; height: 100px; margin-top: 5px; }
+        input[type="file"] { margin-top: 5px; }
+        button { margin-top: 20px; padding: 10px 20px; background: #0070f3; color: white; border: none; cursor: pointer; }
+        #resultado { margin-top: 30px; padding: 15px; background: #f4f4f4; border-radius: 5px; display: none; }
+    </style>
+</head>
+<body>
+
+    <h1>Analisador de Currículos 📄🤖</h1>
+    
+    <label for="vaga">Descrição da Vaga:</label>
+    <textarea id="vaga" placeholder="Cole aqui as exigências da vaga..."></textarea>
+
+    <label for="curriculo">Envie o Currículo (Apenas PDF):</label>
+    <input type="file" id="curriculo" accept=".pdf">
+
+    <button id="btnAnalisar">Analisar Candidato</button>
+
+    <div id="resultado">
+        <h3 id="classificacaoTitulo"></h3>
+        <p><strong>Pontos Fortes:</strong> <span id="pontosFortes"></span></p>
+        <p><strong>Pontos Fracos:</strong> <span id="pontosFracos"></span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
